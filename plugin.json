@@ -1,0 +1,14 @@
+{
+  "id": "orion:item-entity",
+  "version": "1.0.0",
+  "description": "Documentation/marker plugin for the minecraft:item entity type. The type and its spawn/merge/pickup logic remain in OrionServerBE core (tightly coupled to the internal Entity/ItemStack/Dimension model); physics for dropped items comes from the movement/gravity/collision plugins below.",
+  "authors": ["Orion"],
+  "main": "OrionItemEntity.OrionItemEntityPlugin",
+  "depend": [],
+  "softdepend": [
+    { "id": "orion:entity-movement", "load": "before", "versions": ["1.0.0", "99.0.0"] },
+    { "id": "orion:entity-gravity", "load": "before", "versions": ["1.0.0", "99.0.0"] },
+    { "id": "orion:entity-collision", "load": "before", "versions": ["1.0.0", "99.0.0"] }
+  ],
+  "provides": ["orion:item-entity"]
+}
